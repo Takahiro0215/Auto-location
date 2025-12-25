@@ -1,0 +1,36 @@
+package com.example.autolocation
+
+import android.content.Context
+import android.media.Image
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.ArrayAdapter
+import android.widget.ImageView
+import android.widget.TextView
+
+class ReservationArrayAdapter (
+    context: Context,
+    private val layoutResId: Int,
+    private val list: ArrayList<ReservationVoiture>
+) : ArrayAdapter<ReservationVoiture>(context, layoutResId, list) {
+
+    override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+        val inflater = LayoutInflater.from(context)
+        val view = convertView ?: inflater.inflate(layoutResId, parent, false)
+
+        val img = view.findViewById<ImageView>(R.id.imgVoiture)
+        val tvNom = view.findViewById<TextView>(R.id.tvNomVoiture)
+        val tvDates = view.findViewById<TextView>(R.id.tvDates)
+        val tvStatut = view.findViewById<TextView>(R.id.tvStatut)
+
+        val item = list[position]
+
+        img.setImageResource(item.voitureImage)
+        tvNom.text = item.voitureNom
+        tvDates.text = "Du ${item.dateDebut} au ${item.dateFin}"
+        tvStatut.text = "Statut : ${item.statut}"
+
+        return view
+    }
+}

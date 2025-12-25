@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginTop="70dp">
+
+    <EditText
+        android:id="@+id/etNom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nom de la voiture" />
+
+    <EditText
+        android:id="@+id/etAnnee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Année"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etCouleur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Couleur" />
+
+    <EditText
+        android:id="@+id/etImmatriculation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Immatriculation" />
+
+    <EditText
+        android:id="@+id/etImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nom de l'image" />
+
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enregistrer"
+        android:backgroundTint="#8E24AA"/>
+
+</LinearLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingTop="100dp">
+
+    <TextView
+        android:id="@+id/tvAdminMainTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu Administrateur"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="80dp" />
+
+    <Button
+        android:id="@+id/btnListeVoiture"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Liste de Voitures"
+        android:backgroundTint="#1976D2"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnListeClient"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Liste de Clients"
+        android:backgroundTint="#388E3C"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnListeReservation"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Liste de Reservatiion"
+        android:backgroundTint="#ff8800" />
+
+</LinearLayout>

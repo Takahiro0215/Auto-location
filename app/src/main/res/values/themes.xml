@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.AutoLocation" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/nav_black</item>
+
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="android:statusBarColor">@color/nav_black</item>
+    </style>
+
+    <style name="Theme.AutoLocation" parent="Base.Theme.AutoLocation" />
+</resources>
